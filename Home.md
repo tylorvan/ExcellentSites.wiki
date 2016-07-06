@@ -12,6 +12,7 @@ http://woshijpf.github.io/2016/06/14/Android-NDK-Tombstone-Crash-%E5%88%86%E6%9E
 
 Blogs
 ==================================================================================
+
 http://www.jcodecraeer.com/
 http://www.trinea.cn/
 http://blog.csdn.net/luoshengyang
@@ -32,17 +33,22 @@ http://www.android-studio.org/
 http://droidyue.com/
 http://a.codekk.com/
 http://blog.csdn.net/yanbober/article/details/48394201
+
 ==================================================================================
 
 developer site & source code
 ---------------------------------------------------------------------------------
+
 https://developer.android.com/index.html
 http://androidxref.com/
 http://www.grepcode.com/
 http://so.chongbuluo.com/
+
 ---------------------------------------------------------------------------------
 
 URI encode
 ==================================================================================
+
 http://tool.chinaz.com/tools/urlencode.aspx
+
 ==================================================================================
