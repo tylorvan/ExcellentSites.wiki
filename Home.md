@@ -3,9 +3,9 @@ Welcome to the ExcellentSites wiki!
 UI
 ---------------------------------------------------------------------------------
 
-https://github.com/Trinea/android-open-project
+<a href="https://github.com/Trinea/android-open-project" >Android 开源项目分类汇总</a>
 
-https://github.com/wasabeef/awesome-android-ui
+<a href="https://github.com/wasabeef/awesome-android-ui" >Android Awesome UI</a>
 
 https://github.com/facebook/redex
 
